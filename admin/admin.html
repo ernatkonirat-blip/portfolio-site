@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Админ — Портфолио</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin/static/admin.css">
+</head>
+<body>
+
+<!-- ===== КІРУ ===== -->
+<div class="auth" id="auth" hidden>
+  <form class="card" id="loginForm" autocomplete="on">
+    <div class="logo">🔐</div>
+    <h1>Портфолио админ</h1>
+    <p class="muted">Резюмені өзгерту үшін кіріңіз</p>
+    <label>Логин<input id="u" autocomplete="username" required></label>
+    <label>Пароль<input id="p" type="password" autocomplete="current-password" required></label>
+    <button class="btn primary" type="submit">Кіру →</button>
+    <div class="err" id="loginErr"></div>
+  </form>
+  <form class="card" id="codeForm" hidden>
+    <div class="logo">📲</div>
+    <h1>Кіру коды</h1>
+    <p class="muted"><b id="codeVia">Код жіберілді</b><br>6 таңбалы код, 5 минут жарамды.</p>
+    <input id="code" class="code" inputmode="numeric" maxlength="6" autocomplete="one-time-code" required>
+    <button class="btn primary" type="submit">Растау</button>
+    <button class="btn ghost" type="button" id="backLogin">← Қайта бастау</button>
+    <div class="err" id="codeErr"></div>
+  </form>
+</div>
+
+<!-- ===== РЕДАКТОР ===== -->
+<div class="app" id="app" hidden>
+  <header class="top">
+    <div class="brand">⚙️ Резюме редакторы</div>
+    <div class="actions">
+      <span class="dirty" id="dirty">● сақталмаған өзгеріс бар</span>
+      <a class="btn ghost" href="/" target="_blank" rel="noopener">Сайтты ашу ↗</a>
+      <button class="btn primary" id="saveBtn">💾 Сақтау</button>
+      <button class="btn ghost" id="logoutBtn">Шығу</button>
+    </div>
+  </header>
+  <nav class="tabs" id="tabs">
+    <button data-tab="kk" class="on">🇰🇿 Қазақша</button>
+    <button data-tab="ru">🇷🇺 Русский</button>
+    <button data-tab="en">🇬🇧 English</button>
+    <button data-tab="common">🔗 Ортақ (жобалар, сілтемелер)</button>
+    <button data-tab="photo">📷 Фото</button>
+    <button data-tab="history">🕓 Тарих</button>
+    <button data-tab="visits">👀 Келушілер</button>
+  </nav>
+  <main class="editor" id="editor"></main>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="/admin/static/admin.js"></script>
+</body>
+</html>

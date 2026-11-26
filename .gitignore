@@ -1,0 +1,10 @@
+# secrets and live data — never commit
+config.json
+.env
+data/*
+!data/resume.example.json
+*.db
+__pycache__/
+*.pyc
+venv/
+.venv/

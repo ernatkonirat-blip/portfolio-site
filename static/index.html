@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Қалкөз Ернат Маратұлы — Резюме</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <button class="pdfbtn" id="pdfBtn">⬇ PDF</button>
+  <div class="langbar" id="langbar">
+    <button data-l="kk">KZ</button><button data-l="ru">RU</button><button data-l="en">EN</button>
+  </div>
+</div>
+<div class="print-bg"></div>
+
+<div class="sheet" id="sheet">
+
+  <!-- Сол жақ: фото -->
+  <aside class="side side-top" id="sec-profile">
+    <div class="photo"><img id="photoImg" alt=""></div>
+  </aside>
+
+  <!-- Оң жақ: негізгі бөлім -->
+  <main class="main">
+    <h1 id="name"></h1>
+    <div class="role" id="role"></div>
+    <p class="about" id="about"></p>
+
+    <h2 class="mh" data-h="exp" id="sec-exp"></h2>
+    <div class="company"><b id="company"></b> · <span id="companyPlace"></span></div>
+    <div class="roles" id="roles"></div>
+
+    <h2 class="mh" data-h="proj" id="sec-proj"></h2>
+    <div class="projects" id="projects"></div>
+  </main>
+
+  <!-- Сол жақ: қалған бөлімдер -->
+  <aside class="side side-rest" id="sec-skills">
+    <h3 data-h="contacts"></h3>
+    <div class="kv" id="contacts"></div>
+
+    <h3 data-h="skills"></h3>
+    <div id="skills"></div>
+
+    <h3 data-h="langs"></h3>
+    <div id="langs"></div>
+
+    <h3 data-h="qual"></h3>
+    <div class="pills" id="qual"></div>
+
+    <h3 data-h="edu"></h3>
+    <div id="edu"></div>
+
+    <h3 data-h="ach"></h3>
+    <div id="ach"></div>
+
+    <h3 data-h="tech"></h3>
+    <div class="pills" id="tech"></div>
+    <div class="tiny" id="techHint"></div>
+
+    <h3 data-h="links"></h3>
+    <div class="kv" id="links"></div>
+  </aside>
+</div>
+
+<nav class="bnav" id="bnav">
+  <a href="#sec-profile" data-s="sec-profile"><i>👤</i><span data-n="profile"></span></a>
+  <a href="#sec-exp" data-s="sec-exp"><i>💼</i><span data-n="exp"></span></a>
+  <a href="#sec-proj" data-s="sec-proj"><i>🚀</i><span data-n="proj"></span></a>
+  <a href="#sec-skills" data-s="sec-skills"><i>🛠</i><span data-n="skills"></span></a>
+</nav>
+
+<div class="toast" id="toast"></div>
+
+<script src="/js/app.js"></script>
+<script src="/js/t.js" defer></script>
+</body>
+</html>

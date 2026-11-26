@@ -1,0 +1,677 @@
+{
+ "COMMON": {
+  "phone": "+7 700 000 00 00",
+  "email": "you@example.com",
+  "tech": [
+   "Python",
+   "Flask",
+   "Django",
+   "Node.js",
+   "C++",
+   "Arduino",
+   "ESP32",
+   "ESP32-S3",
+   "OpenAI API",
+   "Gemini API",
+   "Computer Vision",
+   "Linux",
+   "nginx",
+   "Wi-Fi / Bluetooth",
+   "Obsidian"
+  ],
+  "links": [
+   {
+    "k": "MINDRELAY · TRUST CENTER",
+    "v": "mindrelay-kz.tech",
+    "url": "https://mindrelay-kz.tech"
+   },
+   {
+    "k": "ROBOT",
+    "v": "robot.mindrelay.tech",
+    "url": "https://robot.mindrelay.tech"
+   },
+   {
+    "k": "GITHUB",
+    "v": "github.com/ernatkonirat-blip",
+    "url": "https://github.com/ernatkonirat-blip"
+   }
+  ],
+  "projects": [
+   {
+    "id": "cognexa",
+    "st": "progress",
+    "stack": "ESP32-S3 · OV5640 · Python · Flask · Gemini API",
+    "tech": [
+     "ESP32-S3",
+     "Python",
+     "Flask",
+     "Gemini API",
+     "Computer Vision"
+    ]
+   },
+   {
+    "id": "mindrelay",
+    "st": "done",
+    "stack": "Python · Flask · Node.js · OpenAI GPT-4o · Linux VPS",
+    "link": "mindrelay-kz.tech",
+    "url": "https://mindrelay-kz.tech",
+    "tech": [
+     "Python",
+     "Flask",
+     "Node.js",
+     "OpenAI API",
+     "Linux",
+     "nginx",
+     "Obsidian"
+    ]
+   },
+   {
+    "id": "shyrai",
+    "st": "done",
+    "stack": "Arduino · C++ · датчики",
+    "link": "robot.mindrelay.tech",
+    "url": "https://robot.mindrelay.tech",
+    "tech": [
+     "Arduino",
+     "C++"
+    ]
+   },
+   {
+    "id": "spider",
+    "st": "done",
+    "stack": "ESP32 · servo · Wi-Fi",
+    "tech": [
+     "ESP32",
+     "C++",
+     "Wi-Fi / Bluetooth"
+    ]
+   },
+   {
+    "id": "scanner",
+    "st": "progress",
+    "stack": "ESP32-CAM · SPI · AI API",
+    "tech": [
+     "ESP32",
+     "OpenAI API",
+     "Computer Vision"
+    ]
+   },
+   {
+    "id": "ideaspell",
+    "st": "active",
+    "stack": "Python · Django",
+    "tech": [
+     "Python",
+     "Django"
+    ]
+   },
+   {
+    "id": "faethon",
+    "st": "done",
+    "stack": "Arduino · RGB",
+    "tech": [
+     "Arduino",
+     "C++"
+    ]
+   },
+   {
+    "id": "bilimstar",
+    "st": "paused",
+    "stack": "Web",
+    "tech": []
+   }
+  ],
+  "photo": "/media/photo.jpg"
+ },
+ "I18N": {
+  "ru": {
+   "name": "Қалкөз Ернат<br>Маратұлы",
+   "role": "Робототехника · IoT · AI-разработка · Клиентский сервис",
+   "about": "Студент 4 курса по специальности «Роботы и робототехнические системы». Совмещаю учёбу с работой в Tele2/Altel и самостоятельно создаю проекты в области робототехники, IoT и искусственного интеллекта: от прототипов на Arduino и ESP32 до AI-платформы, которая круглосуточно работает на собственном сервере. Обладаю опытом работы с клиентами и наставничества. Быстро осваиваю новые технологии, ответственно и последовательно довожу проекты до результата.",
+   "h": {
+    "contacts": "Контакты",
+    "skills": "Навыки",
+    "langs": "Языки",
+    "qual": "Личные качества",
+    "edu": "Образование",
+    "ach": "Достижения",
+    "tech": "Технологии в проектах",
+    "links": "Ссылки",
+    "exp": "Опыт работы",
+    "proj": "Проекты"
+   },
+   "c": {
+    "phone": "Телефон",
+    "email": "Email",
+    "city": "Город",
+    "cityV": "Алматы, Казахстан",
+    "mil": "Воинский учёт",
+    "milV": "Военный билет имеется"
+   },
+   "skills": [
+    [
+     "Программирование",
+     "Python, C/C++ (Arduino)"
+    ],
+    [
+     "Электроника и робототехника",
+     "Arduino, ESP32, датчики, сервоприводы"
+    ],
+    [
+     "Инженерное ПО",
+     "MATLAB, AutoCAD, 3ds Max, CorelDRAW"
+    ],
+    [
+     "AI и автоматизация",
+     "AI API, чат-боты, Flask, Linux-серверы"
+    ],
+    [
+     "Офис и CRM",
+     "MS Excel, CRM-системы"
+    ]
+   ],
+   "langs": [
+    [
+     "Казахский",
+     "родной",
+     100
+    ],
+    [
+     "Русский",
+     "разговорный",
+     70
+    ],
+    [
+     "Английский",
+     "базовый",
+     35
+    ]
+   ],
+   "qual": [
+    "Ответственность",
+    "Обучаемость",
+    "Наставничество",
+    "Стрессоустойчивость",
+    "Клиентоориентированность",
+    "Инициативность"
+   ],
+   "edu": {
+    "uni": "Алматинский технологический университет (АТУ)",
+    "lines": [
+     "Бакалавриат, 2023 — 2027",
+     "ОП 6B07104 «Роботы и робототехнические системы»",
+     "Факультет интеллектуальных и инженерных систем"
+    ]
+   },
+   "ach": [
+    [
+     "II место — конкурс «Start Up»-проектов",
+     "Конкурс лучших студентов, Cooding Club, кафедра «Компьютерная инженерия», АТУ · ноябрь 2025"
+    ],
+    [
+     "Грант «Тәуелсіздік ұрпақтары»",
+     "Подана заявка с проектом MindRelay, направление «Информационные технологии» · 2026"
+    ]
+   ],
+   "company": "ТОО «Mobile Telecom-Service»",
+   "companyPlace": "Tele2 / Altel, г. Алматы",
+   "roles": [
+    {
+     "t": "Специалист по интернет-обслуживанию",
+     "d": "12.2025 — наст. время",
+     "dept": "Отдел анализа и управления клиентскими отношениями",
+     "items": [
+      "Обслуживание клиентов через онлайн-каналы: WhatsApp, Telegram, Instagram, Facebook, веб-чат и электронная почта",
+      "Одновременное ведение нескольких диалогов с соблюдением сроков и качества ответов",
+      "Решение технических вопросов, связанных с мобильным интернетом и услугами связи",
+      "Анализ типичных обращений и выявление повторяющихся проблем",
+      "Подготовка предложений по улучшению шаблонов ответов и процессов обслуживания",
+      "Ведение обращений в CRM и контроль их закрытия"
+     ]
+    },
+    {
+     "t": "Оператор-наставник",
+     "d": "11.2025 — 12.2025",
+     "items": [
+      "Обучение и адаптация новых сотрудников: продукты, системы, стандарты обслуживания",
+      "Прослушивание звонков стажёров, разбор ошибок и обратная связь",
+      "Помощь операторам в сложных обращениях в режиме реального времени",
+      "Контроль соблюдения скриптов и оценка готовности стажёров к самостоятельной работе"
+     ]
+    },
+    {
+     "t": "Оператор по обработке входящих вызовов",
+     "d": "05.2025 — 10.2025",
+     "items": [
+      "Приём и обработка входящих звонков абонентов в условиях высокой нагрузки",
+      "Консультирование по тарифам, услугам, акциям и условиям обслуживания",
+      "Первичная диагностика проблем со связью, мобильным интернетом и настройками устройств",
+      "Разъяснение списаний, подключение и отключение услуг, оформление обращений в CRM",
+      "Урегулирование конфликтных ситуаций, выполнение стандартов качества и KPI"
+     ]
+    }
+   ],
+   "st": {
+    "done": "завершён",
+    "progress": "в процессе",
+    "active": "активный",
+    "paused": "приостановлен"
+   },
+   "projects": {
+    "cognexa": [
+     "COGNEXA — дипломный проект",
+     "Умное устройство для развития познавательного и аналитического мышления детей. Камера распознаёт предмет, а ИИ не даёт готовый ответ — задаёт наводящие вопросы на казахском языке по 4-уровневому сократовскому методу. Реализованы бэкенд на Flask с Gemini Vision API, HMAC-аутентификация устройства и полный цикл «камера ESP32-S3 → сервер → распознавание → вопросы»."
+    ],
+    "mindrelay": [
+     "MindRelay / N.I.R.A.",
+     "AI-платформа на базе чат-бота для WhatsApp и Telegram с собственной базой знаний. Админ-панель на 3 языках (KZ/RU/EN), двухфакторная аутентификация, Trust Center с юридическими документами. Система круглосуточно работает на собственном VPS (Linux, nginx, systemd, HTTPS)."
+    ],
+    "shyrai": [
+     "Шырай (Shyrai) — эмоциональный робот",
+     "Робот на Arduino Uno, выражающий эмоции анимацией глаз на LCD-экране и реагирующий на движение (MPU-6050) и температуру (DHT11). Есть собственный сайт-презентация."
+    ],
+    "spider": [
+     "Робот-паук на ESP32",
+     "Сборка и программирование четвероногого шагающего робота. Управление доработано с Bluetooth на Wi-Fi."
+    ],
+    "scanner": [
+     "Портативный сканер объектов на ESP32",
+     "Ручное устройство с камерой и экраном: распознаёт объект и выдаёт его анализ с помощью ИИ, результаты отправляются в Telegram-бот."
+    ],
+    "ideaspell": [
+     "IdeaSpell",
+     "Веб-платформа для обмена философскими идеями с двуязычным интерфейсом (KZ/RU)."
+    ],
+    "faethon": [
+     "Faethon",
+     "Сенсорная RGB-лампа с управлением жестами."
+    ],
+    "bilimstar": [
+     "BilimStar",
+     "Инклюзивная образовательная платформа для детей с ограниченными возможностями."
+    ]
+   },
+   "nav": {
+    "profile": "Профиль",
+    "exp": "Опыт",
+    "proj": "Проекты",
+    "skills": "Навыки"
+   },
+   "pdfName": "Резюме_Калкоз_Ернат",
+   "pdfHint": "Скачивание PDF заработает, когда сайт будет опубликован на GitHub Pages. Пока откройте сайт в браузере.",
+   "ui": {
+    "more": "Подробнее",
+    "soon": "Страница проекта будет на следующем шаге",
+    "copied": "Скопировано",
+    "hint": "Нажмите на технологию — подсветятся проекты",
+    "tap": "нажмите, чтобы свернуть/развернуть"
+   }
+  },
+  "kk": {
+   "name": "Қалкөз Ернат<br>Маратұлы",
+   "role": "Робототехника · IoT · AI-әзірлеу · Клиенттік қызмет",
+   "about": "«Роботтар және робототехникалық жүйелер» мамандығының 4-курс студентімін. Оқуды Tele2/Altel-дегі жұмыспен қатар алып жүрмін және робототехника, IoT пен жасанды интеллект саласында өз жобаларымды жасаймын: Arduino мен ESP32-дегі прототиптерден бастап, жеке серверімде тәулік бойы жұмыс істейтін AI-платформаға дейін. Клиенттермен жұмыс және тәлімгерлік тәжірибем бар. Жаңа технологияларды тез меңгеремін, жобаларды жауапкершілікпен соңына дейін жеткіземін.",
+   "h": {
+    "contacts": "Байланыс",
+    "skills": "Дағдылар",
+    "langs": "Тілдер",
+    "qual": "Жеке қасиеттер",
+    "edu": "Білімі",
+    "ach": "Жетістіктер",
+    "tech": "Жобалардағы технологиялар",
+    "links": "Сілтемелер",
+    "exp": "Жұмыс тәжірибесі",
+    "proj": "Жобалар"
+   },
+   "c": {
+    "phone": "Телефон",
+    "email": "Email",
+    "city": "Қала",
+    "cityV": "Алматы, Қазақстан",
+    "mil": "Әскери есеп",
+    "milV": "Әскери билеті бар"
+   },
+   "skills": [
+    [
+     "Бағдарламалау",
+     "Python, C/C++ (Arduino)"
+    ],
+    [
+     "Электроника және робототехника",
+     "Arduino, ESP32, датчиктер, сервожетектер"
+    ],
+    [
+     "Инженерлік бағдарламалар",
+     "MATLAB, AutoCAD, 3ds Max, CorelDRAW"
+    ],
+    [
+     "AI және автоматтандыру",
+     "AI API, чат-боттар, Flask, Linux-серверлер"
+    ],
+    [
+     "Кеңсе және CRM",
+     "MS Excel, CRM-жүйелер"
+    ]
+   ],
+   "langs": [
+    [
+     "Қазақ тілі",
+     "ана тілі",
+     100
+    ],
+    [
+     "Орыс тілі",
+     "ауызекі",
+     70
+    ],
+    [
+     "Ағылшын тілі",
+     "базалық",
+     35
+    ]
+   ],
+   "qual": [
+    "Жауапкершілік",
+    "Тез үйренгіштік",
+    "Тәлімгерлік",
+    "Стресске төзімділік",
+    "Клиентке бағдарлану",
+    "Бастамашылдық"
+   ],
+   "edu": {
+    "uni": "Алматы технологиялық университеті (АТУ)",
+    "lines": [
+     "Бакалавриат, 2023 — 2027",
+     "БББ 6B07104 «Роботтар және робототехникалық жүйелер»",
+     "Интеллектуалды және инженерлік жүйелер факультеті"
+    ]
+   },
+   "ach": [
+    [
+     "II орын — «Start Up» жобалар байқауы",
+     "Үздік студенттер байқауы, Cooding Club, «Компьютерлік инженерия» кафедрасы, АТУ · қараша 2025"
+    ],
+    [
+     "«Тәуелсіздік ұрпақтары» гранты",
+     "MindRelay жобасымен өтінім берілді, «Ақпараттық технологиялар» бағыты · 2026"
+    ]
+   ],
+   "company": "«Mobile Telecom-Service» ЖШС",
+   "companyPlace": "Tele2 / Altel, Алматы қ.",
+   "roles": [
+    {
+     "t": "Интернет-қызмет көрсету маманы",
+     "d": "12.2025 — қазірге дейін",
+     "dept": "Клиенттермен қарым-қатынасты талдау және басқару бөлімі",
+     "items": [
+      "Онлайн-арналар арқылы клиенттерге қызмет көрсету: WhatsApp, Telegram, Instagram, Facebook, веб-чат және электрондық пошта",
+      "Жауап беру мерзімі мен сапасын сақтай отырып, бір мезгілде бірнеше диалог жүргізу",
+      "Мобильді интернет пен байланыс қызметтеріне қатысты техникалық мәселелерді шешу",
+      "Типтік өтініштерді талдап, қайталанатын мәселелерді анықтау",
+      "Жауап шаблондары мен қызмет көрсету процестерін жақсарту бойынша ұсыныстар дайындау",
+      "CRM-де өтініштерді жүргізу және олардың жабылуын бақылау"
+     ]
+    },
+    {
+     "t": "Оператор-тәлімгер",
+     "d": "11.2025 — 12.2025",
+     "items": [
+      "Жаңа қызметкерлерді оқыту және бейімдеу: өнімдер, жүйелер, қызмет көрсету стандарттары",
+      "Тағылымдамашылардың қоңырауларын тыңдау, қателерін талдау және кері байланыс беру",
+      "Күрделі өтініштерде операторларға нақты уақыт режимінде көмектесу",
+      "Скрипттердің сақталуын бақылау және тағылымдамашылардың өз бетінше жұмысқа дайындығын бағалау"
+     ]
+    },
+    {
+     "t": "Кіріс қоңырауларын өңдеу операторы",
+     "d": "05.2025 — 10.2025",
+     "items": [
+      "Жоғары жүктеме жағдайында абоненттердің кіріс қоңырауларын қабылдау және өңдеу",
+      "Тарифтер, қызметтер, акциялар және қызмет көрсету шарттары бойынша кеңес беру",
+      "Байланыс, мобильді интернет және құрылғы баптауларындағы мәселелерге бастапқы диагностика жасау",
+      "Есептен шығаруларды түсіндіру, қызметтерді қосу және өшіру, CRM-де өтініштерді рәсімдеу",
+      "Даулы жағдайларды реттеу, сапа стандарттары мен KPI-ды орындау"
+     ]
+    }
+   ],
+   "st": {
+    "done": "аяқталды",
+    "progress": "жасалуда",
+    "active": "белсенді",
+    "paused": "тоқтатылған"
+   },
+   "projects": {
+    "cognexa": [
+     "COGNEXA — дипломдық жоба",
+     "Балалардың танымдық және аналитикалық ойлауын дамытуға арналған ақылды құрылғы. Камера затты таниды, ал ЖИ дайын жауап бермейді: 4 деңгейлі сократтық әдіс бойынша қазақ тілінде бағыттаушы сұрақтар қояды. Gemini Vision API-мен жұмыс істейтін Flask бэкенді, құрылғының HMAC-аутентификациясы және «ESP32-S3 камерасы → сервер → тану → сұрақтар» толық циклі іске асырылды."
+    ],
+    "mindrelay": [
+     "MindRelay / N.I.R.A.",
+     "WhatsApp пен Telegram-ға арналған, өз білім қоры бар чат-бот негізіндегі AI-платформа. 3 тілдегі (KZ/RU/EN) әкімшілік панель, екі факторлы аутентификация, заңдық құжаттары бар Trust Center. Жүйе жеке VPS-те тәулік бойы жұмыс істейді (Linux, nginx, systemd, HTTPS)."
+    ],
+    "shyrai": [
+     "Шырай (Shyrai) — эмоционалды робот",
+     "Arduino Uno негізіндегі робот: LCD-экрандағы көз анимациясы арқылы эмоция білдіреді, қозғалысқа (MPU-6050) және температураға (DHT11) жауап береді. Жеке таныстыру сайты бар."
+    ],
+    "spider": [
+     "ESP32-дегі өрмекші робот",
+     "Төрт аяқты жүретін роботты құрастыру және бағдарламалау. Басқару Bluetooth-тан Wi-Fi-ға ауыстырылды."
+    ],
+    "scanner": [
+     "ESP32-дегі портативті заттар сканері",
+     "Камерасы мен экраны бар қолға ұстайтын құрылғы: затты танып, ЖИ көмегімен талдау жасайды, нәтижелер Telegram-ботқа жіберіледі."
+    ],
+    "ideaspell": [
+     "IdeaSpell",
+     "Екі тілді (KZ/RU) интерфейсі бар, философиялық идеялармен бөлісуге арналған веб-платформа."
+    ],
+    "faethon": [
+     "Faethon",
+     "Қол қимылымен басқарылатын сенсорлы RGB-шам."
+    ],
+    "bilimstar": [
+     "BilimStar",
+     "Мүмкіндігі шектеулі балаларға арналған инклюзивті білім беру платформасы."
+    ]
+   },
+   "nav": {
+    "profile": "Профиль",
+    "exp": "Тәжірибе",
+    "proj": "Жобалар",
+    "skills": "Дағдылар"
+   },
+   "pdfName": "Түйіндеме_Қалкөз_Ернат",
+   "pdfHint": "PDF жүктеу сайт GitHub Pages-ке шыққанда жұмыс істейді. Әзірге сайтты браузерде ашыңыз.",
+   "ui": {
+    "more": "Толығырақ",
+    "soon": "Жобаның жеке беті келесі қадамда болады",
+    "copied": "Көшірілді",
+    "hint": "Технологияны басыңыз — сол қолданылған жобалар белгіленеді",
+    "tap": "жию/ашу үшін басыңыз"
+   }
+  },
+  "en": {
+   "name": "Kalkoz Yernat<br>Maratuly",
+   "role": "Robotics · IoT · AI Development · Customer Service",
+   "about": "4th-year student in Robots and Robotic Systems. I combine my studies with work at Tele2/Altel and independently build projects in robotics, IoT and artificial intelligence — from Arduino and ESP32 prototypes to an AI platform running 24/7 on my own server. Experienced in customer service and mentoring. I learn new technologies quickly and see projects through to results responsibly and consistently.",
+   "h": {
+    "contacts": "Contacts",
+    "skills": "Skills",
+    "langs": "Languages",
+    "qual": "Personal qualities",
+    "edu": "Education",
+    "ach": "Achievements",
+    "tech": "Technologies in projects",
+    "links": "Links",
+    "exp": "Work experience",
+    "proj": "Projects"
+   },
+   "c": {
+    "phone": "Phone",
+    "email": "Email",
+    "city": "City",
+    "cityV": "Almaty, Kazakhstan",
+    "mil": "Military registration",
+    "milV": "Military ID available"
+   },
+   "skills": [
+    [
+     "Programming",
+     "Python, C/C++ (Arduino)"
+    ],
+    [
+     "Electronics & robotics",
+     "Arduino, ESP32, sensors, servo drives"
+    ],
+    [
+     "Engineering software",
+     "MATLAB, AutoCAD, 3ds Max, CorelDRAW"
+    ],
+    [
+     "AI & automation",
+     "AI APIs, chatbots, Flask, Linux servers"
+    ],
+    [
+     "Office & CRM",
+     "MS Excel, CRM systems"
+    ]
+   ],
+   "langs": [
+    [
+     "Kazakh",
+     "native",
+     100
+    ],
+    [
+     "Russian",
+     "conversational",
+     70
+    ],
+    [
+     "English",
+     "basic",
+     35
+    ]
+   ],
+   "qual": [
+    "Responsibility",
+    "Fast learner",
+    "Mentoring",
+    "Stress resistance",
+    "Customer focus",
+    "Initiative"
+   ],
+   "edu": {
+    "uni": "Almaty Technological University (ATU)",
+    "lines": [
+     "Bachelor's degree, 2023 — 2027",
+     "Program 6B07104 «Robots and Robotic Systems»",
+     "Faculty of Intelligent and Engineering Systems"
+    ]
+   },
+   "ach": [
+    [
+     "2nd place — «Start Up» project competition",
+     "Best student competition, Cooding Club, Department of Computer Engineering, ATU · November 2025"
+    ],
+    [
+     "«Táuelsizdik urpaqtary» grant",
+     "Applied with the MindRelay project, Information Technology track · 2026"
+    ]
+   ],
+   "company": "Mobile Telecom-Service LLP",
+   "companyPlace": "Tele2 / Altel, Almaty",
+   "roles": [
+    {
+     "t": "Internet Service Specialist",
+     "d": "12.2025 — present",
+     "dept": "Customer Relationship Analysis and Management Department",
+     "items": [
+      "Serving customers via online channels: WhatsApp, Telegram, Instagram, Facebook, web chat and email",
+      "Handling several conversations at once while meeting response time and quality standards",
+      "Resolving technical issues related to mobile internet and telecom services",
+      "Analysing typical requests and identifying recurring problems",
+      "Preparing proposals to improve response templates and service processes",
+      "Managing requests in CRM and tracking them to closure"
+     ]
+    },
+    {
+     "t": "Mentor Operator",
+     "d": "11.2025 — 12.2025",
+     "items": [
+      "Training and onboarding new staff: products, systems, service standards",
+      "Reviewing trainees' calls, analysing mistakes and giving feedback",
+      "Assisting operators with complex cases in real time",
+      "Monitoring script compliance and assessing trainees' readiness to work independently"
+     ]
+    },
+    {
+     "t": "Inbound Call Operator",
+     "d": "05.2025 — 10.2025",
+     "items": [
+      "Receiving and handling inbound subscriber calls under high workload",
+      "Advising on tariffs, services, promotions and terms of service",
+      "First-line diagnosis of connectivity, mobile internet and device settings issues",
+      "Explaining charges, activating and deactivating services, logging requests in CRM",
+      "Resolving conflict situations, meeting quality standards and KPIs"
+     ]
+    }
+   ],
+   "st": {
+    "done": "completed",
+    "progress": "in progress",
+    "active": "active",
+    "paused": "paused"
+   },
+   "projects": {
+    "cognexa": [
+     "COGNEXA — graduation project",
+     "A smart device that develops children's cognitive and analytical thinking. The camera recognises an object, and the AI doesn't give a ready answer — it asks guiding questions in Kazakh using a 4-level Socratic method. Built a Flask backend with Gemini Vision API, HMAC device authentication and the full loop «ESP32-S3 camera → server → recognition → questions»."
+    ],
+    "mindrelay": [
+     "MindRelay / N.I.R.A.",
+     "An AI platform built on a WhatsApp and Telegram chatbot with its own knowledge base. Admin panel in 3 languages (KZ/RU/EN), two-factor authentication, Trust Center with legal documents. The system runs 24/7 on its own VPS (Linux, nginx, systemd, HTTPS)."
+    ],
+    "shyrai": [
+     "Shyrai — emotional robot",
+     "An Arduino Uno robot that expresses emotions through eye animation on an LCD screen and reacts to motion (MPU-6050) and temperature (DHT11). Has its own presentation website."
+    ],
+    "spider": [
+     "ESP32 spider robot",
+     "Assembled and programmed a four-legged walking robot. Reworked its control from Bluetooth to Wi-Fi."
+    ],
+    "scanner": [
+     "Portable ESP32 object scanner",
+     "A handheld device with a camera and screen: it recognises an object and gives an AI analysis of it, with results sent to a Telegram bot."
+    ],
+    "ideaspell": [
+     "IdeaSpell",
+     "A web platform for sharing philosophical ideas with a bilingual interface (KZ/RU)."
+    ],
+    "faethon": [
+     "Faethon",
+     "A touch-sensitive RGB lamp controlled by hand gestures."
+    ],
+    "bilimstar": [
+     "BilimStar",
+     "An inclusive educational platform for children with disabilities."
+    ]
+   },
+   "nav": {
+    "profile": "Profile",
+    "exp": "Experience",
+    "proj": "Projects",
+    "skills": "Skills"
+   },
+   "pdfName": "CV_Kalkoz_Yernat",
+   "pdfHint": "PDF download will work once the site is published on GitHub Pages. For now, open the site in a browser.",
+   "ui": {
+    "more": "Details",
+    "soon": "Project page comes in the next step",
+    "copied": "Copied",
+    "hint": "Tap a technology to highlight its projects",
+    "tap": "tap to collapse/expand"
+   }
+  }
+ }
+}

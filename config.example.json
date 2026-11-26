@@ -1,0 +1,11 @@
+{
+  "secret_key": "change-me-to-a-long-random-string",
+  "admin_user": "admin",
+  "admin_hash": "<generate with tools/make_hash.py>",
+  "port": 8096,
+  "cookie_secure": true,
+  "tg_token": "",
+  "tg_chat_id": "",
+  "wa_phone": "",
+  "wa_url": "http://127.0.0.1:5001/send"
+}
